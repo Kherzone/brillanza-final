@@ -1,0 +1,41 @@
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 40px;
+  background-color: #0a0a0a; /* Negro profundo */
+  border-bottom: 1px solid #333;
+  font-family: sans-serif;
+}
+
+.brand {
+  font-family: 'Times New Roman', serif;
+  font-size: 1.8rem;
+  color: #fff;
+  cursor: pointer;
+  letter-spacing: 1px;
+}
+
+.menu {
+  display: flex;
+  gap: 30px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.menu a {
+  text-decoration: none;
+  color: #888;
+  font-size: 0.95rem;
+  transition: color 0.3s ease;
+}
+
+.menu a:hover, .menu a.active {
+  color: #D4AF37; /* Dorado al pasar el mouse o activo */
+}
+
+.user {
+  color: #ccc;
+  font-size: 0.9rem;
+}

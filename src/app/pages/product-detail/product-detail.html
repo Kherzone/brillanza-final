@@ -1,0 +1,22 @@
+<div class="detail-wrapper" *ngIf="product">
+  
+  <div class="text-col">
+    <h1 class="prod-title">{{ product.titulo }}</h1>
+    <p class="prod-price">$ {{ product.precio }}</p>
+    <p class="prod-desc">{{ product.descripcion }}</p>
+    
+    <div class="actions">
+      <button class="btn-buy">Añadir a la Cesta</button>
+      <p class="stock-info">Disponible en tienda</p>
+    </div>
+  </div>
+
+  <div class="visual-col">
+    <span class="badge">VISTA 3D INTERACTIVA</span>
+    <canvas #canvas3d></canvas>
+    <p class="hint">Modelo generado en tiempo real con Three.js</p>
+  </div>
+
+</div>
+
+<div *ngIf="!product" class="loading">Cargando joya...</div>

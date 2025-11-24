@@ -1,0 +1,110 @@
+.detail-wrapper {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 60px;
+  padding: 80px 20px;
+  background-color: #111;
+  min-height: 100vh;
+  color: white;
+}
+
+/* Columna Texto */
+.text-col {
+  flex: 1;
+  max-width: 500px;
+  padding-top: 20px;
+}
+
+.prod-title {
+  font-family: 'Times New Roman', serif;
+  font-size: 3rem;
+  margin-bottom: 10px;
+  color: #fff;
+}
+
+.prod-price {
+  color: #D4AF37; /* Dorado */
+  font-size: 2rem;
+  font-weight: bold;
+  margin-bottom: 30px;
+  border-bottom: 1px solid #333;
+  padding-bottom: 20px;
+  display: inline-block;
+}
+
+.prod-desc {
+  color: #ccc;
+  line-height: 1.8;
+  font-size: 1.1rem;
+  margin-bottom: 40px;
+}
+
+.btn-buy {
+  background-color: #D4AF37;
+  color: #000;
+  border: none;
+  padding: 15px 50px;
+  font-weight: bold;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.btn-buy:hover {
+  background-color: #fff;
+}
+
+.stock-info {
+  margin-top: 15px;
+  color: #4caf50; /* Verde sutil */
+  font-size: 0.9rem;
+}
+
+/* Columna 3D */
+.visual-col {
+  flex: 1;
+  max-width: 500px;
+  height: 500px;
+  background: radial-gradient(circle, #2a2a2a 0%, #000 100%);
+  border: 1px solid #333;
+  border-radius: 10px;
+  position: relative;
+  box-shadow: 0 20px 50px rgba(0,0,0,0.5);
+}
+
+canvas {
+  width: 100%;
+  height: 100%;
+  display: block;
+  outline: none;
+}
+
+.badge {
+  position: absolute;
+  top: 20px;
+  right: 20px;
+  background: #D4AF37;
+  color: #000;
+  padding: 5px 10px;
+  font-weight: bold;
+  font-size: 0.7rem;
+  border-radius: 2px;
+}
+
+.hint {
+  position: absolute;
+  bottom: 15px;
+  width: 100%;
+  text-align: center;
+  color: #666;
+  font-size: 0.8rem;
+}
+
+.loading {
+  text-align: center;
+  padding: 100px;
+  color: #D4AF37;
+  background: #111;
+}

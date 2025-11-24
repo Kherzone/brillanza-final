@@ -1,0 +1,16 @@
+.hero { height: 85vh; background: radial-gradient(circle, #222 0%, #000 100%); display: flex; align-items: center; justify-content: center; text-align: center; color: white; }
+.overlay { max-width: 700px; padding: 20px; }
+h1 { font-family: 'Times New Roman', serif; font-size: 3.5rem; margin-bottom: 20px; color: #fff; }
+p { font-size: 1.2rem; color: #ccc; margin-bottom: 30px; }
+.btn-gold { background: #D4AF37; color: #000; border: none; padding: 12px 30px; font-weight: bold; cursor: pointer; text-transform: uppercase; transition: 0.3s; letter-spacing: 1px; }
+.btn-gold:hover { background: #fff; }
+
+/* Sección extra para que no se vea vacío */
+.featured { padding: 60px 20px; background: #111; text-align: center; }
+.featured h2 { color: #D4AF37; font-family: 'Times New Roman', serif; font-size: 2rem; margin-bottom: 40px; }
+.grid-fake { display: flex; justify-content: center; gap: 30px; flex-wrap: wrap; }
+.card-fake { width: 250px; padding: 20px; background: #1a1a1a; border: 1px solid #333; border-radius: 4px; }
+.circle { width: 100px; height: 100px; border-radius: 50%; margin: 0 auto 20px; }
+.circle.gold { background: radial-gradient(circle, #ffd700, #b8860b); }
+.circle.silver { background: radial-gradient(circle, #fff, #ccc); }
+.card-fake h3 { color: #fff; font-size: 1rem; font-family: sans-serif; }
